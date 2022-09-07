@@ -1,4 +1,4 @@
-## Posix
+## Unix
 
 [Adapted from.](https://github.com/ziglang/zig/wiki/How-to-build-LLVM,-libclang,-and-liblld-from-source#posix)
 
