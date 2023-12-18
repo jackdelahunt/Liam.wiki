@@ -65,4 +65,17 @@ let last_element : []i64 = array[array.size - 1u64:$];
 
 # Type coercion
 
-### Coercian locati
+### Coercian locations
+- function call arguments
+- struct instantiation arguments
+- let statements
+
+### Rules
+Size upcasting with same number type
+```rust
+let x: i32 = 100i32;
+let y : i64 = x;
+```
+```rust
+let x: i64 = 10i8;
+```
