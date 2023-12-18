@@ -62,3 +62,7 @@ let full_slice : []i64 = array[$:$];
 let first_element : []i64 = array[$:1];
 let last_element : []i64 = array[array.size - 1u64:$];
 ```
+
+# Type coercion
+
+### Coercian locati
