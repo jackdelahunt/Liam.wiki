@@ -20,13 +20,6 @@ fn func_name(param: type) return_type {
 }
 ```
 
-### For Loops
-```rust
-for let i := 0; i < 10; i = i + 1; {
-    println::<i64>(i);   
-}
-```
-
 ### Structs
 ```rust
 struct struct_name {
@@ -61,6 +54,25 @@ let array : [3]i64 = [3]i64{1, 2, 3};
 let full_slice : []i64 = array[$:$];
 let first_element : []i64 = array[$:1];
 let last_element : []i64 = array[array.size - 1u64:$];
+```
+
+### For Loops
+```rust
+let arr := [3]i64{1, 2, 3};
+
+for let i := 0; i < arr.size; i = i + 1; {
+    arr[i] = arr[i] + 1;
+}
+
+// iterate over array 
+for elem : arr {
+    
+}
+
+// iterate over slice of array
+for elem : arr[$:$] {
+    
+}
 ```
 
 # Type coercion
